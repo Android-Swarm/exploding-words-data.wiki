@@ -14,6 +14,6 @@ The progress should be displayed according to the following format
 ## Word Editing
 * The `txt` file should be editable
    * Permitted operations: add, delete, and lookup
-      * Add operations should add a new word if the word is not in the list
-      * Delete operations should remove a word if the word is in the list
-      * Lookup operations should tell if the word is in the list
+      * Add operations should add a new word if the word is not in the file
+      * Delete operations should remove a word if the word is in the file
+      * Lookup operations should tell if the word is in the file
