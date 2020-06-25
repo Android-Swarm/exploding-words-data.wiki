@@ -9,7 +9,7 @@
 
 #### Progress Display
 The progress should be displayed according to the following format
-> (`items_done`/`total_items`) Processing word `word`: `action_description`
+> (`items_done`/`total_items` (`percent_done`%)) Last processed is `word`
 
 ## Word Editing
 * The `txt` file should be editable
