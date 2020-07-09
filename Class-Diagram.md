@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/Android-Swarm/exploding-words-data/blob/documentation/Class%20Diagram.png "Class Diagram")
